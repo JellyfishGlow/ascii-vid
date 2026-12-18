@@ -1,3 +1,15 @@
+"""Provides main entrypoint for the program and input handling.
+
+When the program is run using the main function, input will first be collected
+from the user. Then, the video file specified by the user will be compiled to
+a text video and saved to the folder specified by the user. During the
+compilation process, each frame of the video will be converted to a stream of
+ASCII characters, similarly to ASCII art.
+
+Functions:
+main: runs the ASCII Video program
+"""
+
 import os
 
 class _CompileVideoConfig:
